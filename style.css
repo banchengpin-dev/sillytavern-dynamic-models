@@ -1,0 +1,19 @@
+.dmd-provider-controls {
+    align-items: center;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 10px;
+    margin-top: 6px;
+}
+
+.dmd-provider-controls[hidden] {
+    display: none;
+}
+
+.dmd-provider-status {
+    opacity: 0.85;
+}
+
+.dmd-provider-status[data-state="error"] {
+    color: var(--SmartThemeQuoteColor);
+}
